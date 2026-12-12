@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session deliverables",
+    "description": "A conversation view of every turn's goal and deliverable files with their Git state, a per-turn deliverables card, and clickable file paths in the transcript."
+  }
+}

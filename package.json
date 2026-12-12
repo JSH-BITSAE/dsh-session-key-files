@@ -1,0 +1,54 @@
+{
+  "name": "@JSH-BITSAE/dsh-session-key-files",
+  "version": "1.0.0",
+  "description": "Session deliverables: every turn's result files with their Git state, a top conversation view, per-turn cards, and clickable paths.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deliverables",
+    "files",
+    "git",
+    "web-ui"
+  ],
+  "author": "JSH-BITSAE",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JSH-BITSAE/dsh-session-key-files.git"
+  },
+  "homepage": "https://github.com/JSH-BITSAE/dsh-session-key-files#readme",
+  "bugs": {
+    "url": "https://github.com/JSH-BITSAE/dsh-session-key-files/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    },
+    "engines": {
+      "dsh": ">=0.2.2-rc.3"
+    }
+  }
+}

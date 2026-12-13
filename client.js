@@ -1,11 +1,11 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-session-key-files',
+  id: '@JSH-BITSAE/dsh-session-key-files',
   factory(require) {
     const React = require('react')
     const h = React.createElement
 
     /** This implementation's identity in the tab system (also the body seat's key). */
-    const ID = '@local/dsh-session-key-files'
+    const ID = '@JSH-BITSAE/dsh-session-key-files'
     /** Sidebar tab type discriminator. */
     const KIND = 'key-files'
     /** Conversation View id; also the tab label's locale namespace. */

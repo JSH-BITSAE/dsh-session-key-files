@@ -1,6 +1,6 @@
 {
   "name": "@JSH-BITSAE/dsh-session-key-files",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Session deliverables: every turn's result files with their Git state, a top conversation view, per-turn cards, and clickable paths.",
   "type": "module",
   "exports": {
@@ -48,7 +48,7 @@
       ]
     },
     "engines": {
-      "dsh": ">=0.2.2-rc.3"
+      "dsh": ">=0.3.0-0"
     }
   }
 }

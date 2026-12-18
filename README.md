@@ -119,7 +119,7 @@ AGENTS.md 里只留一行**指针**（告诉你/模型这套规则归插件管�
 
 ## 安装
 
-要求：DSH 0.2.2-rc.5（Web profile）。
+要求：DSH 0.3.0 或更新（Web profile）。。
 
 **在 DSH Web 里装**：**Plugins** → 安装插件，填入 `github:JSH-BITSAE/dsh-session-key-files`，安装后启用本 bundle，再刷新页面（Ctrl+Shift+R）。
 
